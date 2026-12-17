@@ -2,7 +2,7 @@
 
 **Пакетная печать листов из модели AutoCAD в единый PDF.**
 
-[English](README.en.md) · [Скачать DLL](https://github.com/Scalleennee/PlotU/releases/latest) · [Сообщить об ошибке](https://github.com/Scalleennee/PlotU/issues)
+[English](README.en.md) · [Скачать DLL](https://github.com/Scalleennee/PlotU/releases) · [Сообщить об ошибке](https://github.com/Scalleennee/PlotU/issues)
 
 ## Возможности
 
