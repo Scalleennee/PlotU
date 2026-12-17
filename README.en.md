@@ -1,6 +1,6 @@
 # PlotU
 
-[Русский](README.md) · [Download](https://github.com/Scalleennee/PlotU/releases/latest)
+[Русский](README.md) · [Download](https://github.com/Scalleennee/PlotU/releases)
 
 PlotU is a C# plug-in for AutoCAD that prints selected model-space sheet frames into a single multi-page PDF. It handles mixed scales, orientations, and extended paper sizes without Adobe Acrobat or VBA Enabler.
 
