@@ -1,0 +1,13 @@
+*.dll
+*.exe
+*.pdb
+*.dwg
+*.bak
+*.dwl
+*.dwl2
+*.pdf
+bin/
+obj/
+.vs/
+dist/
+
