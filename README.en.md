@@ -4,6 +4,16 @@
 
 PlotU is a C# plug-in for AutoCAD that prints selected model-space sheet frames into a single multi-page PDF. It handles mixed scales, orientations, and extended paper sizes without Adobe Acrobat or VBA Enabler.
 
+## Features
+
+- Automatically prints every selected frame as a separate page and merges all pages into **one multi-page PDF** with the chosen file name; no manual merging or layout creation is needed.
+- Prints directly from model space using closed rectangular polylines on a designated layer; objects on other layers are filtered out during frame selection.
+- Detects supported scales (1:1, 1:100, 1:500), standard A0–A4 sizes and supported extended sizes (e.g. A4×3), in portrait or landscape orientation.
+- Orders sheets left to right, row by row from top to bottom, regardless of selection order.
+- Prints in color with object transparency and lineweights.
+- Uses the built-in AutoCAD PDF plotter; no Adobe Acrobat, VBA Enabler or third-party PDF printer required.
+- Single DLL and `PLOTU` command; choose the destination PDF before plotting.
+
 ## Quick start
 
 Requires full AutoCAD 2023 x64 on Windows. Other versions have not been tested.
